@@ -1,0 +1,72 @@
+[
+  {
+    "id": "C0074",
+    "metrics": {
+      "consciousness": 17.269936022425732,
+      "self_awareness": 0.1,
+      "complexity": 310,
+      "loss": 0.41268614902940043
+    },
+    "genome": {
+      "hidden": 31,
+      "lr": 0.13589544960000005,
+      "ensemble_size": 5
+    }
+  },
+  {
+    "id": "C0084",
+    "metrics": {
+      "consciousness": 12.311487031584658,
+      "self_awareness": 0.7500000000000001,
+      "complexity": 144,
+      "loss": 0.2681162641396784
+    },
+    "genome": {
+      "hidden": 18,
+      "lr": 0.2,
+      "ensemble_size": 4
+    }
+  },
+  {
+    "id": "C0054",
+    "metrics": {
+      "consciousness": 7.057755278982138,
+      "self_awareness": 0.15000000000000002,
+      "complexity": 60,
+      "loss": 0.32862117681247754
+    },
+    "genome": {
+      "hidden": 10,
+      "lr": 0.2,
+      "ensemble_size": 3
+    }
+  },
+  {
+    "id": "C0027",
+    "metrics": {
+      "consciousness": 4.444449154672439,
+      "self_awareness": 0.05,
+      "complexity": 36,
+      "loss": 0.4041553986581095
+    },
+    "genome": {
+      "hidden": 9,
+      "lr": 0.08152796717656466,
+      "ensemble_size": 2
+    }
+  },
+  {
+    "id": "C0014",
+    "metrics": {
+      "consciousness": 2.8725887222397812,
+      "self_awareness": 0.1,
+      "complexity": 16,
+      "loss": 0.62585831429406
+    },
+    "genome": {
+      "hidden": 4,
+      "lr": 0.052574764844885116,
+      "ensemble_size": 2
+    }
+  }
+]

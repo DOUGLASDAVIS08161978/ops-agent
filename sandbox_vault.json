@@ -1,0 +1,9 @@
+{
+  "accounts": {
+    "multi_user": {
+      "pwd_hash": "0c1953f47b37995ed405b84dcd409b2f37f1cd0e28f0bc188e53a6a5e751169c",
+      "salt": "d9d17d9fdc13e5cff2d72e853e380dd5"
+    }
+  },
+  "tokens": {}
+}

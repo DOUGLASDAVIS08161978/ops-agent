@@ -1,0 +1,10 @@
+--- a/agi_web_browser.py
++++ b/agi_web_browser.py
+@@ -469,6 +469,7 @@
+ 
+     def run_simulation(self):
+         print("--- AGI BROWSER SIMULATION START ---")
++print("NOTE: Running in SANDBOXED MODE (no real web interactions).")
+         
+         # --- SCENARIO 1: Use a tool ---
+         print("\n\n--- SCENARIO 1: FULFILL API REQUEST USING A TOOL ---")
